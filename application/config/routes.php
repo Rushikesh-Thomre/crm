@@ -60,21 +60,4 @@ $route['sidebar'] = 'base/sidebar';
 
 //Superadmin
 $route['dashboard'] = 'superadmin/dashboard';
-$route['managestations'] = 'superadmin/managestations';
-$route['chargerstatus'] = 'superadmin/chargerstatus';
-$route['softwareupdates'] = 'superadmin/softwareupdates';
-$route['usermanagement'] = 'superadmin/usermanagement';
-$route['authentication'] = 'superadmin/authentication';
-$route['userdata'] = 'superadmin/userdata';
-$route['realtimesessions'] = 'superadmin/realtimesessions';
-$route['sessionhistory'] = 'superadmin/sessionhistory';
-$route['powerusage'] = 'superadmin/powerusage';
-$route['loadsharing'] = 'superadmin/loadsharing';
-$route['PaymentProcessing'] = 'superadmin/PaymentProcessing';
-$route['revenuereport'] = 'superadmin/revenuereport';
-$route['report'] = 'superadmin/report';
-$route['generalsettings'] = 'superadmin/generalsettings';
-$route['monetizationsettings'] = 'superadmin/monetizationsettings';
-$route['login'] = 'superadmin/login';
-$route['profile'] = 'superadmin/profile';
 //
